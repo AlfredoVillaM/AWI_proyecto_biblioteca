@@ -7,9 +7,14 @@ use App\Livewire\Settings\TwoFactor;
 use Illuminate\Support\Facades\Route;
 use Laravel\Fortify\Features;
 
-Route::get('/', function () {
+/*Route::get('/', function () {
     return view('welcome');
+})->name('home');*/
+
+Route::get('/', function () {
+    return redirect()->route('login');
 })->name('home');
+
 
 Route::view('dashboard', 'dashboard')
     ->middleware(['auth', 'verified'])
