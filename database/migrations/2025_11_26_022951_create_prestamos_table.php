@@ -22,7 +22,7 @@ return new class extends Migration
             $table->date('fecha_limite')->nullable();
             $table->timestamps();
             $table->softDeletes();
-                });
+        });
     }
 
     /**
